@@ -30,12 +30,12 @@ Open the output tab of `05_analysis`. The files in `paper_outputs` map to the pa
 
 | Paper | File |
 |---|---|
-| Table I | `table1_setup.csv` |
-| Table II | `table_coherence.csv` |
-| Table III | `table2_headline.csv` (Erased BPB is unablated BPB plus damage) |
-| Mean-shift shares in Section IV-B | `table3a_masking.csv` |
-| Layer counts (16 of 16 and 28 of 28) | `table3b_layer_robustness.csv` |
-| Figure 1 | `fig1_per_layer_bpb.png`, `table_a1_per_layer.csv` |
+| Table I | `setup.csv` |
+| Table II | `coherence.csv` |
+| Table III | `erasure_results.csv` (Erased BPB is unablated BPB plus damage) |
+| Mean-shift shares in Section IV-B | `masking.csv` |
+| Layer counts (16 of 16 and 28 of 28) | `layer_robustness.csv` |
+| Figure 1 | `fig1_per_layer_bpb.png`, `per_layer.csv` |
 | All of the above in one file | `paper_numbers.txt` |
 
 In the code, `bpb_damage` is the paper's damage (ΔBPB) and `bpb_closure` is the damage reduction.
