@@ -32,13 +32,13 @@ Open the output tab of `05_analysis`. The files in `paper_outputs` map to the pa
 |---|---|
 | Table I | `setup.csv` |
 | Table II | `coherence.csv` |
-| Table III | `erasure_results.csv` (Erased BPB is unablated BPB plus damage) |
-| Mean-shift shares in Section IV-B | `masking.csv` |
+| Table III | `erasure_results.csv` (Erased BPB is the unablated BPB in `coherence.csv` plus damage) |
+| Mean-shift shares in Section IV-B (42% and 46%) | derived from Table III, see the MEAN-SHIFT DIAGNOSTIC section of `paper_numbers.txt` |
 | Layer counts (16 of 16 and 28 of 28) | `layer_robustness.csv` |
 | Figure 1 | `fig1_per_layer_bpb.png`, `per_layer.csv` |
 | All of the above in one file | `paper_numbers.txt` |
 
-In the code, `bpb_damage` is the paper's damage (ΔBPB) and `bpb_closure` is the damage reduction.
+In `erasure_results.csv`, `bpb_pre` and `bpb_post` are the damage (ΔBPB) before and after adaptation, and `bpb_closure` is the damage reduction.
 
 ## Reproducing from scratch
 
